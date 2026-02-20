@@ -1,0 +1,22 @@
+body{
+    background: linear-gradient(135deg, red, blue);
+    font-size: 20px;
+}
+
+.content{
+    border-radius: 20px;
+    background-color: rgb(11, 30, 31);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    padding: 20px;
+    height: 300px;
+}
+
+.container{
+    text-align: center;
+}
+.ul{
+    text-align: justify;
+}

@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+.item{
+    text-align: center;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+}
+
+.header {
+    grid-column: 1 / 3;
+}
+
+.content{
+    grid-column: 2 / 3;
+}
+
+.footer{
+    grid-column: 1 / 3;
+}
